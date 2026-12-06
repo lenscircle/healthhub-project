@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d2230">
+  <meta name="description" content="HealthHub is a student-built healthcare access and health education prototype.">
+  <title>HealthHub — Care, made easier</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> A healthcare access and awareness concept <span class="announcement-note">Educational demo · Not a medical service</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="HealthHub home">
+      <span class="brand-mark" aria-hidden="true">＋</span>
+      <span>health<span>hub</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="siteNav">
+      <a href="#care">Find care</a><a href="#specialties">Specialties</a><a href="#library">Health library</a><a href="#about">About</a>
+      <button class="button button-small" data-open-booking>Request an appointment <span>↗</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR WELLBEING, IN ONE PLACE</div>
+        <h1>Better access.<br><em>Better informed.</em><br>Healthier tomorrows.</h1>
+        <p class="hero-description">Explore care options, learn about everyday health, and take a more informed next step. HealthHub brings useful healthcare information into one simple experience.</p>
+        <div class="hero-actions"><a class="button" href="#care">Explore care <span>↗</span></a><a class="text-link" href="#library">Explore health guides <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>H</i><i>+</i><i>♡</i></div><span>A concept built around <strong>accessible health information</strong></span></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract healthcare illustration">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="visual-card card-main"><div class="card-top"><span class="mini-label">HEALTHHUB / TODAY</span><span class="pulse">● LIVE CONCEPT</span></div><div class="heart-symbol">♡</div><h2>Your health journey<br>starts with a step.</h2><p>Small, informed choices can make a meaningful difference.</p><div class="card-bottom"><span>CARE</span><span>CLARITY</span><span>COMMUNITY</span></div></div>
+        <div class="floating-note note-top"><span class="note-icon">✳</span><div><strong>Health knowledge</strong><small>Made easier to explore</small></div></div>
+        <div class="floating-note note-bottom"><span class="note-icon note-teal">＋</span><div><strong>Care discovery</strong><small>Find a starting point</small></div></div>
+        <div class="visual-spark spark-one">✦</div><div class="visual-spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><span>BUILT AROUND FOUR SIMPLE IDEAS</span><div><b>01</b> Access</div><div><b>02</b> Awareness</div><div><b>03</b> Simplicity</div><div><b>04</b> Trust</div></section>
+
+    <section class="section care-section" id="care">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> START HERE</div><h2>Find a path to <em>care.</em></h2></div><p>Explore sample care categories and provider profiles. This prototype uses fictional demo listings, not a verified medical directory.</p></div>
+      <div class="search-panel"><div class="search-input-wrap"><span>⌕</span><input id="doctorSearch" type="search" placeholder="Search specialty or provider" aria-label="Search specialty or provider"></div><select id="specialtyFilter" aria-label="Filter by specialty"><option value="all">All specialties</option><option value="General Medicine">General Medicine</option><option value="Dermatology">Dermatology</option><option value="Paediatrics">Paediatrics</option><option value="Mental Wellness">Mental Wellness</option></select><button class="button" id="searchButton">Search <span>→</span></button></div>
+      <div class="results-meta"><span id="resultsCount">Sample profiles</span><span class="demo-tag">DEMO DATA</span></div>
+      <div class="provider-grid" id="providerGrid" aria-live="polite">
+        <article class="provider-card" data-specialty="General Medicine" data-search="dr aanya mehra general medicine primary care"><div class="provider-top"><div class="provider-avatar avatar-blue">AM</div><span class="sample-label">SAMPLE</span></div><div class="provider-specialty">GENERAL MEDICINE</div><h3>Dr. Aanya Mehra</h3><p>Primary care · Preventive health</p><div class="provider-footer"><span>Profile preview</span><button class="arrow-button" data-doctor="Dr. Aanya Mehra" aria-label="Request appointment with Dr. Aanya Mehra">↗</button></div></article>
+        <article class="provider-card" data-specialty="Dermatology" data-search="dr kabir sen dermatology skin care"><div class="provider-top"><div class="provider-avatar avatar-peach">KS</div><span class="sample-label">SAMPLE</span></div><div class="provider-specialty">DERMATOLOGY</div><h3>Dr. Kabir Sen</h3><p>Skin health · General dermatology</p><div class="provider-footer"><span>Profile preview</span><button class="arrow-button" data-doctor="Dr. Kabir Sen" aria-label="Request appointment with Dr. Kabir Sen">↗</button></div></article>
+        <article class="provider-card" data-specialty="Paediatrics" data-search="dr sara khan paediatrics child health"><div class="provider-top"><div class="provider-avatar avatar-lilac">SK</div><span class="sample-label">SAMPLE</span></div><div class="provider-specialty">PAEDIATRICS</div><h3>Dr. Sara Khan</h3><p>Child health · Growth and development</p><div class="provider-footer"><span>Profile preview</span><button class="arrow-button" data-doctor="Dr. Sara Khan" aria-label="Request appointment with Dr. Sara Khan">↗</button></div></article>
+        <article class="provider-card" data-specialty="Mental Wellness" data-search="dr arjun das mental wellness wellbeing"><div class="provider-top"><div class="provider-avatar avatar-mint">AD</div><span class="sample-label">SAMPLE</span></div><div class="provider-specialty">MENTAL WELLNESS</div><h3>Dr. Arjun Das</h3><p>Wellbeing · Supportive conversations</p><div class="provider-footer"><span>Profile preview</span><button class="arrow-button" data-doctor="Dr. Arjun Das" aria-label="Request appointment with Dr. Arjun Das">↗</button></div></article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>No sample profiles match your search. Try another term or specialty.</div>
+    </section>
+
+    <section class="specialty-band" id="specialties"><div class="section-heading light-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> EXPLORE BY NEED</div><h2>Care starts with a <em>conversation.</em></h2></div><p>Choose a category to filter the sample profiles above. This is a navigation demo, not a substitute for professional evaluation.</p></div><div class="specialty-list"><button data-specialty-shortcut="General Medicine"><span>✚</span>General medicine <b>↗</b></button><button data-specialty-shortcut="Dermatology"><span>◉</span>Skin &amp; hair <b>↗</b></button><button data-specialty-shortcut="Paediatrics"><span>⌂</span>Child health <b>↗</b></button><button data-specialty-shortcut="Mental Wellness"><span>♡</span>Mental wellness <b>↗</b></button></div></section>
+
+    <section class="section library-section" id="library"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> LEARN &amp; UNDERSTAND</div><h2>A little more health <em>knowledge.</em></h2></div><p>Simple educational topics to help you prepare better questions and understand common health concepts.</p></div><div class="article-grid">
+      <article class="article-card article-feature"><div class="article-art art-one"><span class="art-cross">＋</span><span class="art-orbit"></span><span class="art-small">WELLBEING NOTES / 01</span></div><div class="article-content"><div class="article-meta">HEALTH BASICS <span>·</span> 4 MIN READ</div><h3>Building a habit of preventive healthcare</h3><p>Understand the idea of routine check-ups, health awareness, and keeping track of questions for your clinician.</p><button class="article-link" data-article="preventive">Read overview <span>→</span></button></div></article>
+      <article class="article-card"><div class="article-art art-two"><span class="art-sun">☼</span><span class="art-small">WELLBEING NOTES / 02</span></div><div class="article-content"><div class="article-meta">DAILY WELLNESS <span>·</span> 3 MIN READ</div><h3>Understanding sleep and daily routines</h3><p>A general introduction to sleep routines and why consistency can matter.</p><button class="article-link" data-article="sleep">Read overview <span>→</span></button></div></article>
+      <article class="article-card"><div class="article-art art-three"><span class="art-leaf">❋</span><span class="art-small">WELLBEING NOTES / 03</span></div><div class="article-content"><div class="article-meta">PATIENT PREP <span>·</span> 5 MIN READ</div><h3>How to prepare for a doctor's visit</h3><p>Organise your questions, medicines list, and relevant records before an appointment.</p><button class="article-link" data-article="visit">Read overview <span>→</span></button></div></article>
+    </div></section>
+
+    <section class="about-section" id="about"><div class="about-symbol">＋</div><div class="about-copy"><div class="eyebrow"><span class="eyebrow-line"></span> THE IDEA BEHIND HEALTHHUB</div><h2>Healthcare information should feel <em>clearer.</em></h2><p>HealthHub is a student-built concept exploring how a simple digital experience could make health education and care discovery easier to navigate. It is an early portfolio prototype designed around clarity, accessibility, and responsible communication.</p><div class="about-points"><span>✓ Clear information architecture</span><span>✓ Responsive, accessible interface</span><span>✓ No diagnosis or treatment claims</span></div></div><div class="about-side"><div class="side-stat"><strong>01</strong><span>Student concept</span></div><div class="side-stat"><strong>04</strong><span>Sample care categories</span></div><div class="side-stat"><strong>03</strong><span>Health learning topics</span></div></div></section>
+
+    <section class="cta-section"><div><div class="eyebrow"><span class="eyebrow-line"></span> TAKE THE NEXT STEP</div><h2>Make your next health<br><em>conversation count.</em></h2><p>Use the demo form to explore the appointment request flow. Please do not enter real medical or personal information.</p></div><button class="button button-light" data-open-booking>Try the demo <span>↗</span></button></section>
+  </main>
+
+  <footer class="footer"><a class="brand brand-footer" href="#home"><span class="brand-mark">＋</span><span>health<span>hub</span></span></a><p>A student-built healthcare access &amp; awareness prototype.</p><div class="footer-bottom"><span>© <span id="year"></span> HealthHub Concept</span><span>Educational demo · Not for medical use</span><a href="#home">Back to top ↑</a></div></footer>
+
+  <div class="modal-backdrop" id="bookingModal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <div class="eyebrow"><span class="eyebrow-line"></span> INTERACTIVE DEMO</div><h2 id="modalTitle">Request an <em>appointment.</em></h2><p class="modal-intro">This form runs only in your browser. It does not contact a clinic or send your information anywhere.</p>
+      <form id="bookingForm"><label>Your name<input name="name" required maxlength="60" autocomplete="name" placeholder="Enter a demo name"></label><label>Email address<input name="email" type="email" required maxlength="100" autocomplete="email" placeholder="name@example.com"></label><label>Care category<select name="specialty" id="modalSpecialty" required><option value="">Choose a category</option><option>General Medicine</option><option>Dermatology</option><option>Paediatrics</option><option>Mental Wellness</option></select></label><label>Preferred date<input name="date" id="preferredDate" type="date" required></label><label>Optional note<textarea name="note" rows="3" maxlength="180" placeholder="Keep this generic. Do not include symptoms or medical details."></textarea></label><button class="button modal-submit" type="submit">Save demo request <span>→</span></button><p class="form-disclaimer">Do not use this prototype for urgent care, diagnosis, treatment, or real appointment booking.</p></form>
+      <div class="success-state" id="successState" hidden><div class="success-icon">✓</div><h3>Demo request saved.</h3><p>Your sample request is stored only in this browser. No clinic has been contacted.</p><button class="button" id="doneButton">Done</button></div>
+    </section>
+  </div>
+
+  <div class="article-modal-backdrop" id="articleModal" hidden><section class="article-modal" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle"><button class="modal-close" id="closeArticle" aria-label="Close">×</button><div class="eyebrow"><span class="eyebrow-line"></span> HEALTHHUB LEARNING NOTE</div><h2 id="articleModalTitle"></h2><div id="articleBody" class="article-body"></div><p class="article-disclaimer">General education only. This is not individual medical advice. Discuss personal health questions with a qualified healthcare professional.</p></section></div>
+</body>
+</html>
